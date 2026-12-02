@@ -1,0 +1,7 @@
+@misc{cao2026scorecentering,
+  title        = {Score Centering is the Sampler's On-Policy Policy Gradient},
+  author       = {Cao, Haoqun},
+  year         = {2026},
+  howpublished = {\url{https://kencao2007.github.io/notes/score_centering.pdf}},
+  note         = {Technical note}
+}
